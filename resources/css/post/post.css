@@ -1,0 +1,25 @@
+body {
+    background-color: var(--dark);  
+    & form {
+        & .form-btn {
+            background-color: var(--primary);
+            color: var(--secondary);
+            transition: all 0.3s ease;
+            font-weight: 600;
+            &:hover {
+                background-color: var(--secondary);
+                color: var(--primary);
+                
+                transition: all 0.3s ease;  
+            }
+        }
+    }
+}
+.posts-container {
+    padding-top:2rem;
+    padding-bottom:2rem;
+    & .post-item {
+        background-color: var(--light);
+    }
+}
+

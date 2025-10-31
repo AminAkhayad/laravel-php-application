@@ -1,0 +1,11 @@
+.dashboard-container {
+    .hidden {
+        .relative {
+            button {
+                background:var(--secondary);
+                color: var(--on-secondary);
+                
+            }
+        }
+    }
+}

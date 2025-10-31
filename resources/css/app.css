@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --primary: #000000;
+    --secondary: #ffcd05;
+    --light: #f8f9fa;
+    --dark: #343a40;
+    --max-width: 90rem;
+}
+body {
+    font-family: 'Nunito', sans-serif;
+    scroll-behavior: smooth;
+    & ul {
+        list-style: none;   
+    }
+
+    & .login-register {
+        & img  {
+            width: 11rem;
+            height: 11rem;
+            display: block;
+        }
+    }
+}
+
